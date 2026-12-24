@@ -5,13 +5,13 @@ Thomas E. Allen
 *AI in Everyday Language* is a free textbook intended as a survey of the field of artificial intelligence for people who may never write a line of code. It tells the story from Babbage and Lovelace to today's language models and agents, and it assumes no mathematics or programming. The last chapters take up ethics and where the technology may be going.
 
 - **Read it online:** https://thomas-allen-ai.github.io/ai-in-everyday-language/
-- **Download the whole book as a PDF:** [ai-in-everyday-language.pdf](https://thomas-allen-ai.github.io/ai-in-everyday-language/ai-in-everyday-language.pdf) (13 MB, in color)
+- **Download the whole book as a PDF:** [ai-in-everyday-language.pdf](https://thomas-allen-ai.github.io/ai-in-everyday-language/ai-in-everyday-language.pdf) (15 MB, in color)
 
 The web pages work on a phone, search the whole book, and open from a folder on your own computer if you download them.
 
 ## Using and sharing the book
 
-The book grew out of stories I have been telling students since 2014 and out of a course at Centre College for people with no background in computing. The preface says how it was written, including the part that AI tools played in it. I hope that it will be useful beyond my own classes, so I am sharing it openly. You are welcome to use it, change it, and build on it. The main condition is that you give credit. The details, and a special case for the poem in Chapter 13, are under "License" below.
+The book grew out of a course at Centre College for people with no background in computing, which I first taught in January 2025 and which is now in its third year. I have been teaching about artificial intelligence at different levels since 2014. The preface says how it was written, including the part that AI tools played in it. I hope that it will be useful beyond my own classes, so I am sharing it openly. You are welcome to use it, change it, and build on it. The main condition is that you give credit. The details, and a special case for the poem in Chapter 13, are under "License" below.
 
 If you teach, you may assign it, print it, or adapt the chapters you need for your own students.
 
